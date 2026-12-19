@@ -1,6 +1,6 @@
 <div align="center">
 <a href="https://digital.pro.br/chat">
-[<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=260&section=header&text=Hi%2C%20I%27m%20Willian%20%F0%9F%91%8B">](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=header&reversal=true&text=Digital+Pro+Labs&textBg=true&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)
+<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=header&reversal=true&text=Digital+Pro+Labs&textBg=true&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60">
 </a>
 
 <a href="https://digital.pro.br/services">
